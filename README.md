@@ -5,7 +5,7 @@ Taller de Diseño de Interfaces · Universidad Adolfo Ibáñez · 2026 · Prof. 
 **Autor:** Pedro Claro
 
 ▶️ **Jugar:** https://pclarow.github.io/aframe-cielo/  
-🎬 **Video demostrativo:** https://pclarow.github.io/videos-proyectos/meteoritos-en-atacama.mp4  
+🎬 **Video demostrativo:** https://pclarow.github.io/videos-proyectos/videos-livianos/meteoritos-en-atacama.mp4  
 📁 **Portafolio:** https://pclarow.github.io/Portafolio-Pedro-Claro/
 
 ## Descripción
